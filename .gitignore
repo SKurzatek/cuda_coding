@@ -1,0 +1,10 @@
+kmeans_cpu/build/*
+!kmeans_cpu/build/Makefile
+
+kmeans_cuda/build/*
+!kmeans_cuda/build/Makefile
+kmeans_cuda/data/
+kmeans_cuda/cmake
+kmeans_cuda/gpu_warmup.txt
+kmeans_cuda/cmake
+kmeans_cuda/.venv/

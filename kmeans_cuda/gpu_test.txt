@@ -1,0 +1,21 @@
+/*
+    // GPU test
+    int device_count = 0;
+    cudaError_t err = cudaGetDeviceCount(&device_count);
+    if (err != cudaSuccess) {
+        std::cerr << "cudaGetDeviceCount error: "
+                  << cudaGetErrorString(err) << "\n";
+        return 1;
+    }
+
+    if (device_count == 0) {
+        std::cout << "No CUDA devices found.\n";
+        return 0;
+    }
+
+    cudaDeviceProp prop;
+    cudaGetDeviceProperties(&prop, 0);
+    std::cout << "Found " << device_count
+              << " CUDA device(s). Using device 0: "
+              << prop.name << "\n"; 
+    */

@@ -1,0 +1,28 @@
+'''
+SWEEPS = [
+    {
+        "sweep": "n_points",
+        "param_name": "n_points",
+        "values": [100_000, 500_000, 1_000_000, 2_000_000, 3_000_000, 4_000_000, 5_000_000],
+        "base_n_points": None,      # ignored for this sweep
+        "base_dim": 20,
+        "base_k": 20,
+    },
+    {
+        "sweep": "dim",
+        "param_name": "dim",
+        "values": [3, 5, 10, 20, 30, 40, 50, 60, 75],
+        "base_n_points": 1_000_000,
+        "base_dim": None,           # ignored for this sweep
+        "base_k": 20,
+    },
+    {
+        "sweep": "k",
+        "param_name": "k",
+        "values": [3, 5, 10, 20, 30, 40, 50, 60, 75],
+        "base_n_points": 1_000_000,
+        "base_dim": 20,
+        "base_k": None,             # ignored for this sweep
+    },
+]
+'''
